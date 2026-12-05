@@ -1,1 +1,2 @@
-intial project
+initial project
+updated on github1
