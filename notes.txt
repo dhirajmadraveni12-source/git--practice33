@@ -1,2 +1,7 @@
+<<<<<<< HEAD
 intial project
 login feature added
+
+initial project
+data has been updated on github
+refs/remotes/origin/main
